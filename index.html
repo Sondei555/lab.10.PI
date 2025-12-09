@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 10: jQuery (Завдання 1, 2, 3)</title>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Лабораторна робота з jQuery</h1>
+
+    <div class="task-section">
+        <h2>Завдання 1 & 2: Приховування/Показ, Модифікація тексту, Hover</h2>
+        <p>Це перший абзац.</p> <a href="#" class="button">Натисніть, щоб показати текст</a> 
+        <div id="hide_text" class="initial-div-style">Демонстраційний прихований текст</div> 
+        <p>Це останній абзац.</p> </div>
+
+    <div class="task-section">
+        <h2>Завдання 3: Обробка подій та Форма</h2>
+
+        <h3>3.1. Клік/Подвійний клік</h3>
+        <div id="target_click_div" class="click-target">Клікніть один раз (рамка/заливка), двічі (повернення).</div>
+
+        <h3>3.2. Кнопки з повідомленнями</h3>
+        <button id="single_click_btn">Одинарний клік</button>
+        <button id="double_click_btn">Подвійний клік</button>
+
+        <h3>3.3. Показати/Приховати Зображення</h3>
+        <p><a href="#" id="toggle_image_link">Показати зображення</a></p>
+        <img id="image_target" src="https://picsum.photos/200/100" alt="Це підпис: Тестове зображення для jQuery" style="display:none; margin-top: 10px;">
+
+        <h3>3.4. Перевірка форми</h3>
+        <p>Введіть в текстове поле слово 'correct'.</p>
+        <form id="validation_form" action="javascript:alert('Успішно!');">
+            <div>
+                <input type="text" id="input_correct" />
+                <input type="submit" value="Відправити" />
+                <span></span> </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

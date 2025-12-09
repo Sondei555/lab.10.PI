@@ -1,0 +1,43 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.task-section { margin-bottom: 25px; padding: 15px; border: 1px solid #ddd; }
+h2 { border-bottom: 1px solid #eee; padding-bottom: 5px; }
+
+/* Базовий стиль Div для Завдання 1/2 */
+.initial-div-style {
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    width: 300px;
+    margin-top: 10px;
+    transition: all 0.3s ease; /* Для плавності hover-ефекту */
+}
+/* Стиль, який додається/видаляється при hover (Завдання 2.2) */
+.hover-style {
+    border: 3px solid green !important; 
+    background-color: #e6ffe6 !important; 
+    cursor: pointer;
+}
+
+/* Базовий стиль Div для Завдання 3.1 */
+.click-target {
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    width: 300px;
+    margin-top: 10px;
+    transition: all 0.2s; /* Для плавності клік-ефекту */
+    cursor: pointer;
+}
+/* Спеціальний стиль для кліку (Завдання 3.1) */
+.special-style {
+    border: 3px dashed red !important;
+    background-color: #ffe0e0 !important;
+}
+
+/* Стиль для повідомлень про помилку в Завданні 3.4 */
+span {
+    display: none; /* Приховано за замовчуванням */
+    margin-left: 10px;
+    color: red;
+    font-weight: bold;
+}
